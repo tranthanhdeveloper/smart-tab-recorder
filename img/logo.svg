@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 16 96 96">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a3246"/>
+      <stop offset="1" stop-color="#0f141f"/>
+    </linearGradient>
+    <linearGradient id="tab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e3e7ee"/>
+    </linearGradient>
+  </defs>
+  <!-- 96×96 artwork inside the 128 canvas, as Chrome recommends -->
+  <rect x="16" y="16" width="96" height="96" rx="24" fill="url(#bg)"/>
+  <!-- browser tab (Chrome-style slanted tab on the left) joined to the window: the cassette shell -->
+  <path fill="url(#tab)" d="M26 52a8 8 0 0 1 8-8h0.5l3.2-8.6A6 6 0 0 1 43.3 31h14.4a6 6 0 0 1 5.6 4.4L65.5 44H94a8 8 0 0 1 8 8v34a8 8 0 0 1-8 8H34a8 8 0 0 1-8-8z"/>
+  <!-- cassette window with two reels; the left reel is the red REC light -->
+  <rect x="36" y="53" width="56" height="24" rx="12" fill="#1b2130"/>
+  <rect x="58" y="60" width="12" height="10" rx="2" fill="#2c3447"/>
+  <circle cx="48" cy="65" r="8" fill="#e5484d"/>
+  <circle cx="48" cy="65" r="2.6" fill="#ffd9da"/>
+  <circle cx="80" cy="65" r="6.5" fill="none" stroke="#c9cfda" stroke-width="3"/>
+  <!-- cassette foot (the trapezoid at the bottom edge of a tape) -->
+  <path d="M46 94l4-9h28l4 9z" fill="#c4cad6"/>
+  <circle cx="56" cy="89.5" r="1.6" fill="#8a93a6"/>
+  <circle cx="72" cy="89.5" r="1.6" fill="#8a93a6"/>
+</svg>
