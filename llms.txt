@@ -2,7 +2,7 @@
 
 > Record any Chrome tab with its sound to MP4: free, no watermark, no time limit, no sign-up. Stops by itself when the video ends. Works on Mac and Windows.
 
-Smart Tab Recorder is a Chrome extension (version 1.5.0). It records the picture and sound of one browser tab and saves it as an MP4 or WebM file on the user's computer. It has no account, no analytics and never uploads recordings.
+Smart Tab Recorder is a Chrome extension (version 1.5.1). It records the picture and sound of one browser tab and saves it as an MP4 or WebM file on the user's computer. It has no account, no analytics and never uploads recordings.
 
 ## Links
 
@@ -12,20 +12,24 @@ Smart Tab Recorder is a Chrome extension (version 1.5.0). It records the picture
 - [Privacy Policy](https://tranthanhdeveloper.github.io/smart-tab-recorder/privacy.html)
 - [Terms of Use](https://tranthanhdeveloper.github.io/smart-tab-recorder/terms.html)
 
+## Why people use it
+
+- Stops when the video ends: It reads the video’s length and stops on its own. No more coming back to two hours of a frozen end screen.
+- Only that tab, with its sound: No microphone, no notification pings, no other windows. A clean recording every time.
+- Internal audio on a Mac: The tab’s sound is recorded directly, so you don’t need audio drivers or workarounds.
+- Record with your speakers muted: Keep working or listen to something else. The file still has the tab’s sound.
+- Never lose a recording: It is written to disk as it goes. If the browser closes, what was recorded is kept, and next time it continues as part 2.
+- Private by design: No account, no analytics, no uploads. Your recordings never leave your computer.
+
 ## Features (free)
 
-- Records the tab’s sound: Only that tab’s picture and sound: no microphone, no other tabs, no notifications. Mute your speakers and the file still has sound.
-- Stops when the video ends: It reads the video’s length and stops by itself. Or record for a set time, or until you press stop.
-- Mac and Windows, nothing else to install: Tab sound is recorded on a Mac too, without extra audio drivers.
-- MP4, up to 4K at 60 fps: MP4 (H.264/AAC) or WebM, saved straight to your Downloads folder. No watermark.
-- Pause and resume: The video pauses with the recording, so you get one seamless file.
-- Continues as part 2: Stopped halfway? Next time it seeks to where it stopped and saves part 2.
-- Fills the tab with the video: Menus, comments and sidebars stay out of the recording.
+- MP4 up to 4K at 60 fps: MP4 (H.264/AAC) or WebM, from a data-saving 720p to 4K.
 - Record only a segment: From 05:00 to 12:30 of the video: it seeks there and stops exactly at the end.
-- Cut & join: Trim the ends, remove parts from the middle and join part 1 and part 2, with no quality loss or exact to the frame. Save any frame as a picture.
-- Full-page screenshots: The visible tab, an area you drag, or the whole long page in one PNG.
-- Safe if the browser closes: Recording is written to disk as it goes, so what was recorded is kept.
-- Private, no sign-up: No account, no analytics, no uploads. Recordings never leave your computer.
+- Pause and resume: The video pauses with the recording, so you get one seamless file.
+- Fill the tab with the video: Menus, comments and chat stay out of the picture.
+- Cut & join, built in: Trim the ends, cut out the middle, join part 1 and part 2 — with no quality loss, or exact to the frame.
+- Full-page screenshots: The visible tab, an area you drag, or a whole long page in one PNG.
+- 12 languages: English, Tiếng Việt, Español, Português, Français, Deutsch, 日本語, 한국어, 中文, Русский, Bahasa Indonesia.
 
 ## Guides
 
