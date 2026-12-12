@@ -26,6 +26,13 @@ p.sub { text-align:center; color:var(--muted); margin:0 0 24px; }
 .price .amt { font-size:34px; font-weight:700; margin:8px 0; }
 .price .tag { color:var(--accent); font-weight:600; font-size:13px; text-transform:uppercase; letter-spacing:.05em; }
 .free { text-align:center; color:var(--muted); margin-top:4px; }
+.badges { list-style:none; padding:0; margin:0 auto 26px; display:flex; flex-wrap:wrap; justify-content:center; gap:8px 18px; color:var(--text); font-size:15px; }
+.badges li { white-space:nowrap; }
+.how { list-style:none; padding:0; margin:32px 0; display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:18px; }
+.how li { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; }
+.how .num { display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; margin-bottom:10px; }
+.how h3 { margin:0 0 6px; font-size:17px; }
+.how p { margin:0; color:var(--muted); font-size:15px; }
 .faq { max-width:760px; margin:24px auto 0; }
 .faq h3 { font-size:18px; margin:28px 0 6px; }
 .faq p { margin:0; color:var(--muted); }
