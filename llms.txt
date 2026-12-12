@@ -1,0 +1,79 @@
+# Smart Tab Recorder
+
+> Record any Chrome tab with sound to MP4. Stops when the video ends, queues links, schedules recordings, takes full-page screenshots. No account, no uploads.
+
+Smart Tab Recorder is a Chrome extension (version 1.5.0). It records the picture and sound of one browser tab and saves it as an MP4 or WebM file on the user's computer. It has no account, no analytics and never uploads recordings.
+
+## Links
+
+- [Chrome Web Store listing](https://chromewebstore.google.com/detail/opplldapkndbnnlgjkphiplalpiikegdf): install the extension
+- [Website](https://tranthanhdeveloper.github.io/smart-tab-recorder/) ([Tiếng Việt](https://tranthanhdeveloper.github.io/smart-tab-recorder/index.vi.html))
+- [Get Pro](https://buy.polar.sh/polar_cl_fqQahRilRNfTOzSXswjDEpGdLc6KFpmYPjSYR26JXhQ): 7-day pass, 30-day pass or Lifetime, sold by Polar
+- [Privacy Policy](https://tranthanhdeveloper.github.io/smart-tab-recorder/privacy.html)
+- [Terms of Use](https://tranthanhdeveloper.github.io/smart-tab-recorder/terms.html)
+
+## Features (free)
+
+- Stops when the video ends: Smart Tab Recorder reads the video length and stops by itself. Or record for a set time, or until you press stop.
+- Only that tab, with its sound: No microphone, no other tabs, no notifications. Mute your speakers — the file still has sound.
+- Pause and resume: The video pauses with the recording, so you get one seamless file.
+- Continues as part 2: Stopped halfway? Next time it seeks to where it stopped and saves part 2.
+- Fills the tab with the video: Menus, comments and sidebars stay out of the recording.
+- Record only a segment: From 05:00 to 12:30 of the video: Smart Tab Recorder seeks there and stops exactly at the end.
+- Cut & join: Trim the ends, remove parts from the middle and join part 1 and part 2 — with no quality loss, or exact to the frame. Save any frame as a picture.
+- Safe if the browser closes: Recording is written to disk as it goes, so what was recorded is kept.
+- Up to 4K at 60 fps: MP4 (H.264/AAC) or WebM, saved straight to your Downloads folder.
+- Private by design: No account, no analytics, no uploads. Recordings never leave your computer.
+- 12 languages: English, Tiếng Việt, Español, Português, Français, Deutsch, 日本語, 한국어, 中文 and more.
+
+## Screenshots (free)
+
+- Visible part of the tab: Click “Screenshot” in the popup or press Alt+Shift+S. Works on background tabs too.
+- An area you choose: Press Alt+Shift+A and drag a box around the part you want. Esc cancels.
+- The whole page: Press Alt+Shift+F: the page is scrolled and stitched into one picture. Fixed menus appear once, and very long pages are saved in parts.
+- A frame of a video: In Cut & join, press S or click “Save frame” to save the current frame at the video’s full resolution.
+
+## Pro
+
+- Parallel queue: Paste a list of links and record them in several lanes at once; each lane moves on when a video ends.
+- Schedules: Record once, every day or on chosen weekdays — hands-free.
+- Several tabs at once: Record as many tabs at the same time as your computer can handle.
+- Prices: 7-day pass $4.99, 30-day pass $9.99, Lifetime $29. Passes don't renew automatically. One key works on up to 5 computers.
+
+## FAQ
+
+### How do I record a Chrome tab with its sound?
+
+Install Smart Tab Recorder, open the tab, click the extension icon and press “Start recording this tab”. Only that tab’s picture and sound are recorded — no microphone and no other tabs — and the MP4 is saved to Downloads/Smart Tab Recorder.
+
+### Can the recording stop by itself when the video ends?
+
+Yes. Smart Tab Recorder reads the length of the video on the page and stops when it ends. You can also record for a set number of minutes, record only a segment such as 05:00–12:30, or stop by hand.
+
+### Can I record many videos without watching?
+
+Yes, with Pro. Paste a list of links into the queue and they are recorded one after another, in several parallel lanes if you like. Schedules start recordings at a set time, once, daily or on chosen weekdays.
+
+### Can it take a screenshot of a whole web page?
+
+Yes. Press Alt+Shift+F and the page is scrolled and stitched into one PNG. Alt+Shift+A captures an area you drag, and Alt+Shift+S captures the visible part of the tab.
+
+### Is it free?
+
+The free plan records one tab at a time with no limit on length, and includes screenshots and Cut & join. Pro adds the queue, schedules and several tabs at once: $4.99 for 7 days, $9.99 for 30 days or $29 for life, with no automatic renewal.
+
+### Are my recordings uploaded anywhere?
+
+No. Recordings, screenshots and settings stay on your computer. There is no account and no analytics; only a Pro license key is checked with Polar, the payment provider.
+
+### Why is my recording black?
+
+Some services protect their videos with DRM, and Chrome shows them as a black picture to any recorder. This is by design and cannot be changed by an extension.
+
+### What format and quality are the files?
+
+MP4 (H.264 video, AAC sound) or WebM, from 720p up to 4K at 60 frames per second. Screenshots are PNG.
+
+## Responsible use
+
+Only record content you own or have permission to record. Content protected by DRM records as a black picture. You are responsible for your recordings — see the Terms of Use.

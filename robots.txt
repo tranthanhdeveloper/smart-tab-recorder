@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tranthanhdeveloper.github.io/smart-tab-recorder/sitemap.xml
