@@ -29,6 +29,13 @@ p.sub { text-align:center; color:var(--muted); margin:0 0 24px; }
 .faq { max-width:760px; margin:24px auto 0; }
 .faq h3 { font-size:18px; margin:28px 0 6px; }
 .faq p { margin:0; color:var(--muted); }
+a.card.link { display:block; text-decoration:none; color:var(--text); }
+a.card.link:hover { border-color:#3a4256; }
+.card .more { display:inline-block; margin-top:10px; color:#8fb4ff; font-size:14px; font-weight:600; }
+.guide .lead { font-size:18px; color:var(--muted); }
+.guide h3 { font-size:17px; margin:22px 0 4px; }
+.guide h3 + p { margin:0; color:var(--muted); }
+.guide li { margin:6px 0; }
 .doc { max-width: 760px; margin: 0 auto; padding: 24px 0 64px; }
 .doc h1 { font-size:34px; }
 .doc .muted { color:var(--muted); }
