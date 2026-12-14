@@ -8,7 +8,7 @@ Smart Tab Recorder is a Chrome extension (version 1.5.1). It records the picture
 
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/opplldapkndbnnlgjkphiplalpiikegdf): install the extension
 - [Website](https://tranthanhdeveloper.github.io/smart-tab-recorder/) ([Tiếng Việt](https://tranthanhdeveloper.github.io/smart-tab-recorder/index.vi.html))
-- [Get Pro](https://buy.polar.sh/polar_cl_fqQahRilRNfTOzSXswjDEpGdLc6KFpmYPjSYR26JXhQ): 7-day pass, 30-day pass or Lifetime, sold by Polar
+- [Get Pro](https://buy.polar.sh/polar_cl_fqQahRilRNfTOzSXswjDEpGdLc6KFpmYPjSYR26JXhQ): 3-day pass, 7-day pass, 30-day pass or Lifetime, sold by Polar
 - [Privacy Policy](https://tranthanhdeveloper.github.io/smart-tab-recorder/privacy.html)
 - [Terms of Use](https://tranthanhdeveloper.github.io/smart-tab-recorder/terms.html)
 
@@ -44,7 +44,7 @@ Smart Tab Recorder is a Chrome extension (version 1.5.1). It records the picture
 - Parallel queue: Paste a list of links and record them in several lanes at once; each lane moves on when a video ends.
 - Schedules: Start a recording at a set time: once, every day or on chosen weekdays. Good for live streams and webinars.
 - Several tabs at once: Record as many tabs at the same time as your computer can handle.
-- Prices: 7-day pass $4.99, 30-day pass $9.99, Lifetime $29. Passes don't renew automatically. One key works on up to 5 computers.
+- Prices: 3-day pass $2.49, 7-day pass $4.99, 30-day pass $9.99, Lifetime $29. Passes don't renew automatically. One key works on up to 5 computers.
 
 ## FAQ
 
